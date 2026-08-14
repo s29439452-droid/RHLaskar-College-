@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RH Laskar College</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #222;
+    }
+
+    header {
+      background: #173b7a;
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 15px;
+    }
+
+    nav {
+      background: #102b5c;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 55px 20px;
+      text-align: center;
+      background: white;
+    }
+
+    .hero h2 {
+      color: #173b7a;
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #173b7a;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section h2 {
+      text-align: center;
+      color: #173b7a;
+      margin-bottom: 25px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      width: 280px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #173b7a;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #102b5c;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 23px;
+      }
+
+      .hero h2 {
+        font-size: 25px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>RH Laskar College</h1>
+    <p>Welcome to Our College Website</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>Welcome to RH Laskar College</h2>
+    <p>
+      A place for quality education, knowledge and overall development of students.
+    </p>
+    <a class="button" href="#about">Learn More</a>
+  </section>
+
+  <section class="section" id="about">
+    <h2>About Our College</h2>
+    <p style="text-align:center; line-height:1.7;">
+      RH Laskar College is dedicated to providing students with
+      quality education and opportunities for academic and personal growth.
+    </p>
+  </section>
+
+  <section class="section" id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Arts</h3>
+        <p>Various subjects and academic programs for Arts students.</p>
+      </div>
+
+      <div class="card">
+        <h3>Political Science</h3>
+        <p>Learn about politics, government, constitution and society.</p>
+      </div>
+
+      <div class="card">
+        <h3>General Courses</h3>
+        <p>Educational programs designed for students' development.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="card" style="margin:auto;">
+      <h3>RH Laskar College</h3>
+      <p>Assam, India</p>
+      <p style="margin-top:10px;">
+        Email: college@example.com
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 RH Laskar College. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
